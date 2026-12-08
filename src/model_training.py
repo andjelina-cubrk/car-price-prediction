@@ -15,6 +15,6 @@ def train_and_save_model(X_train, y_train, model_path='models/car_price_model.jo
     pipeline.fit(X_train, y_train)
     
     os.makedirs(os.path.dirname(model_path), exist_ok=True)
-    joblib.dump(pipeline, model_path)
+    joblib.dump(pipeline, model_path, compress = 3)
     print(f"Model sačuvan u: {model_path}")
     return pipeline

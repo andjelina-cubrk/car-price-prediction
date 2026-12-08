@@ -9,7 +9,7 @@ def train_and_save_model(X_train, y_train, model_path='models/car_price_model.jo
     print("Treniranje modela...")
     pipeline = Pipeline(steps=[
         ('preprocessor', get_preprocessor()),
-        ('regressor', RandomForestRegressor(n_estimators=100, random_state=42,  n_jobs=-1))
+        ('regressor', RandomForestRegressor(n_estimators=30, max_depth = 15, random_state=42,  n_jobs=-1))
     ])
     
     pipeline.fit(X_train, y_train)

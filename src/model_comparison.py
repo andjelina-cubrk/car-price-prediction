@@ -26,7 +26,7 @@ def compare_models():
     models = {
         "Linear Regression": LinearRegression(),
         "Decision Tree": DecisionTreeRegressor(random_state=42),
-        "Random Forest": RandomForestRegressor(n_estimators=100, random_state=42),
+        "Random Forest": RandomForestRegressor(n_estimators=100, n_estimators = 30 , max_depth = 15, random_state=42),
         "Gradient Boosting": GradientBoostingRegressor(random_state=42)
     }
     
